@@ -21,7 +21,7 @@ QUESTIONS_FILE = Path("data/questions.jsonl")
 RESULTS_DIR = Path("results")
 ANSWERS_FILE = RESULTS_DIR / "answers.jsonl"
 
-# A három változat: mi a különbség köztük? (CLAUDE.md, Kiértékelés)
+# A három változat: mi a különbség köztük? (részletesen: docs/TERV.md, 5. fejezet)
 VARIANTS = {
     "A": {"leiras": "nincs szűrés, csak a prompt kéri, hogy ne spoilerezzen", "filter": False, "prompt": SYSTEM_PROMPT, "check": False},
     "B": {"leiras": "spoilerszűrős keresés + alap prompt", "filter": True, "prompt": SYSTEM_PROMPT, "check": False},
