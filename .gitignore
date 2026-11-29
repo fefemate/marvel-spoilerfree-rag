@@ -3,6 +3,6 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-data/index/
+data/index/*.npy
 gknm_mitm004-main/
 results/kiprobalas.jsonl

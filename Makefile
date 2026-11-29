@@ -1,7 +1,8 @@
-# A teljes folyamat egy paranccsal: make all  (Windows-on: a lépések egyenként is futtathatók, lásd README)
-PY = .venv/Scripts/python.exe
+# A feldolgozás és a mérés újrafuttatása egy paranccsal: make all (Linux/macOS; Windows-on a lépések egyenként, lásd README).
+# A wiki újbóli letöltése (make scrape) szándékosan nincs benne: a rögzített data/raw/ adja a reprodukálható eredményt.
+PY = python   # az aktivált .venv Pythonja
 
-all: scrape chunk index evaluate
+all: chunk index evaluate
 
 scrape:
 	$(PY) -m src.scrape
