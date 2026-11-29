@@ -1,0 +1,13 @@
+# Rögzített verziók (Python 3.12.10, Windows 11, 2026-11-26) a reprodukálhatóságért.
+requests==2.34.2
+pyyaml==6.0.4
+python-dotenv==1.2.4
+numpy==2.5.5
+pandas==3.1.1
+matplotlib==3.11.2
+sentence-transformers==6.3.0
+faiss-cpu==1.16.0
+openai==3.60.0
+tqdm==4.70.1
+jupyter==1.1.1
+torch==2.15.0

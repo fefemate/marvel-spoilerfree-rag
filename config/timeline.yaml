@@ -1,0 +1,512 @@
+# Az MCU művei IDŐRENDI (timeline) sorrendben – ez a spoilerszűrő alapja.
+# Forrás: MCU Wiki, "Chronological Order/Viewing Timeline" és "Release Order/Viewing Timeline" oldalak
+#   (https://marvelcinematicuniverse.fandom.com, CC BY-SA), letöltve: 2026-11-26.
+# Válogatás: Doomsday-centrikus (a hallgató döntése alapján, lásd docs/NAPLO.md).
+# Szabály: a sorozatok egy évada egy blokkban marad, és oda kerül, ahol a középső epizódja játszódik.
+# (Ez csak az évad HELYÉT határozza meg az idővonalon. Az epizódok ezen belül sorrendben, KÜLÖN sorszámot
+#  kapnak, és a spoilerszűrő epizódszinten működik: pl. a Loki S1E5-nél (26.) az S1E6 (27.) még tiltott.)
+# Mezők: id, title, type (film/episode/special), [series, season, episode], wiki_page,
+#   timeline_idx (időrendi sorszám), release_idx (megjelenési sorszám).
+# STÁTUSZ: a hallgató jóváhagyta (2026-11-26).
+works:
+- id: captain_america_the_first_avenger
+  title: 'Captain America: The First Avenger'
+  type: film
+  wiki_page: 'Captain America: The First Avenger'
+  timeline_idx: 1
+  release_idx: 5
+- id: captain_marvel
+  title: Captain Marvel
+  type: film
+  wiki_page: Captain Marvel (film)
+  timeline_idx: 2
+  release_idx: 19
+- id: iron_man
+  title: Iron Man
+  type: film
+  wiki_page: Iron Man (film)
+  timeline_idx: 3
+  release_idx: 1
+- id: iron_man_2
+  title: Iron Man 2
+  type: film
+  wiki_page: Iron Man 2
+  timeline_idx: 4
+  release_idx: 3
+- id: thor
+  title: Thor
+  type: film
+  wiki_page: Thor (film)
+  timeline_idx: 5
+  release_idx: 4
+- id: the_incredible_hulk
+  title: The Incredible Hulk
+  type: film
+  wiki_page: The Incredible Hulk
+  timeline_idx: 6
+  release_idx: 2
+- id: the_avengers
+  title: The Avengers
+  type: film
+  wiki_page: The Avengers
+  timeline_idx: 7
+  release_idx: 6
+- id: thor_the_dark_world
+  title: 'Thor: The Dark World'
+  type: film
+  wiki_page: 'Thor: The Dark World'
+  timeline_idx: 8
+  release_idx: 8
+- id: iron_man_3
+  title: Iron Man 3
+  type: film
+  wiki_page: Iron Man 3
+  timeline_idx: 9
+  release_idx: 7
+- id: captain_america_the_winter_soldier
+  title: 'Captain America: The Winter Soldier'
+  type: film
+  wiki_page: 'Captain America: The Winter Soldier'
+  timeline_idx: 10
+  release_idx: 9
+- id: avengers_age_of_ultron
+  title: 'Avengers: Age of Ultron'
+  type: film
+  wiki_page: 'Avengers: Age of Ultron'
+  timeline_idx: 11
+  release_idx: 10
+- id: ant_man
+  title: Ant-Man
+  type: film
+  wiki_page: Ant-Man (film)
+  timeline_idx: 12
+  release_idx: 11
+- id: captain_america_civil_war
+  title: 'Captain America: Civil War'
+  type: film
+  wiki_page: 'Captain America: Civil War'
+  timeline_idx: 13
+  release_idx: 12
+- id: black_widow
+  title: Black Widow
+  type: film
+  wiki_page: Black Widow (film)
+  timeline_idx: 14
+  release_idx: 42
+- id: black_panther
+  title: Black Panther
+  type: film
+  wiki_page: Black Panther (film)
+  timeline_idx: 15
+  release_idx: 16
+- id: spider_man_homecoming
+  title: 'Spider-Man: Homecoming'
+  type: film
+  wiki_page: 'Spider-Man: Homecoming'
+  timeline_idx: 16
+  release_idx: 14
+- id: doctor_strange
+  title: Doctor Strange
+  type: film
+  wiki_page: Doctor Strange (film)
+  timeline_idx: 17
+  release_idx: 13
+- id: thor_ragnarok
+  title: 'Thor: Ragnarok'
+  type: film
+  wiki_page: 'Thor: Ragnarok'
+  timeline_idx: 18
+  release_idx: 15
+- id: ant_man_and_the_wasp
+  title: Ant-Man and the Wasp
+  type: film
+  wiki_page: Ant-Man and the Wasp
+  timeline_idx: 19
+  release_idx: 18
+- id: avengers_infinity_war
+  title: 'Avengers: Infinity War'
+  type: film
+  wiki_page: 'Avengers: Infinity War'
+  timeline_idx: 20
+  release_idx: 17
+- id: avengers_endgame
+  title: 'Avengers: Endgame'
+  type: film
+  wiki_page: 'Avengers: Endgame'
+  timeline_idx: 21
+  release_idx: 20
+- id: loki_s1e1
+  title: 'Loki S1E1: Glorious Purpose'
+  type: episode
+  series: Loki
+  season: 1
+  episode: 1
+  wiki_page: Glorious Purpose (Loki Season One)
+  timeline_idx: 22
+  release_idx: 37
+- id: loki_s1e2
+  title: 'Loki S1E2: The Variant'
+  type: episode
+  series: Loki
+  season: 1
+  episode: 2
+  wiki_page: The Variant
+  timeline_idx: 23
+  release_idx: 38
+- id: loki_s1e3
+  title: 'Loki S1E3: Lamentis'
+  type: episode
+  series: Loki
+  season: 1
+  episode: 3
+  wiki_page: Lamentis
+  timeline_idx: 24
+  release_idx: 39
+- id: loki_s1e4
+  title: 'Loki S1E4: The Nexus Event'
+  type: episode
+  series: Loki
+  season: 1
+  episode: 4
+  wiki_page: The Nexus Event
+  timeline_idx: 25
+  release_idx: 40
+- id: loki_s1e5
+  title: 'Loki S1E5: Journey Into Mystery'
+  type: episode
+  series: Loki
+  season: 1
+  episode: 5
+  wiki_page: Journey Into Mystery
+  timeline_idx: 26
+  release_idx: 41
+- id: loki_s1e6
+  title: 'Loki S1E6: For All Time. Always.'
+  type: episode
+  series: Loki
+  season: 1
+  episode: 6
+  wiki_page: For All Time. Always.
+  timeline_idx: 27
+  release_idx: 43
+- id: wandavision_s1e1
+  title: 'WandaVision S1E1: Filmed Before a Live Studio Audience'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 1
+  wiki_page: Filmed Before a Live Studio Audience
+  timeline_idx: 28
+  release_idx: 22
+- id: wandavision_s1e2
+  title: 'WandaVision S1E2: Don''t Touch That Dial'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 2
+  wiki_page: Don't Touch That Dial
+  timeline_idx: 29
+  release_idx: 23
+- id: wandavision_s1e3
+  title: 'WandaVision S1E3: Now in Color'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 3
+  wiki_page: Now in Color
+  timeline_idx: 30
+  release_idx: 24
+- id: wandavision_s1e4
+  title: 'WandaVision S1E4: We Interrupt This Program'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 4
+  wiki_page: We Interrupt This Program
+  timeline_idx: 31
+  release_idx: 25
+- id: wandavision_s1e5
+  title: 'WandaVision S1E5: On a Very Special Episode...'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 5
+  wiki_page: On a Very Special Episode...
+  timeline_idx: 32
+  release_idx: 26
+- id: wandavision_s1e6
+  title: 'WandaVision S1E6: All-New Halloween Spooktacular!'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 6
+  wiki_page: All-New Halloween Spooktacular!
+  timeline_idx: 33
+  release_idx: 27
+- id: wandavision_s1e7
+  title: 'WandaVision S1E7: Breaking the Fourth Wall'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 7
+  wiki_page: Breaking the Fourth Wall
+  timeline_idx: 34
+  release_idx: 28
+- id: wandavision_s1e8
+  title: 'WandaVision S1E8: Previously On'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 8
+  wiki_page: Previously On
+  timeline_idx: 35
+  release_idx: 29
+- id: wandavision_s1e9
+  title: 'WandaVision S1E9: The Series Finale'
+  type: episode
+  series: WandaVision
+  season: 1
+  episode: 9
+  wiki_page: The Series Finale
+  timeline_idx: 36
+  release_idx: 30
+- id: shang_chi_and_the_legend_of_the_ten_rings
+  title: Shang-Chi and the Legend of the Ten Rings
+  type: film
+  wiki_page: Shang-Chi and the Legend of the Ten Rings
+  timeline_idx: 37
+  release_idx: 44
+- id: falcon_winter_soldier_s1e1
+  title: 'The Falcon and the Winter Soldier S1E1: New World Order'
+  type: episode
+  series: The Falcon and the Winter Soldier
+  season: 1
+  episode: 1
+  wiki_page: New World Order
+  timeline_idx: 38
+  release_idx: 31
+- id: falcon_winter_soldier_s1e2
+  title: 'The Falcon and the Winter Soldier S1E2: The Star-Spangled Man'
+  type: episode
+  series: The Falcon and the Winter Soldier
+  season: 1
+  episode: 2
+  wiki_page: The Star-Spangled Man
+  timeline_idx: 39
+  release_idx: 32
+- id: falcon_winter_soldier_s1e3
+  title: 'The Falcon and the Winter Soldier S1E3: Power Broker'
+  type: episode
+  series: The Falcon and the Winter Soldier
+  season: 1
+  episode: 3
+  wiki_page: Power Broker (episode)
+  timeline_idx: 40
+  release_idx: 33
+- id: falcon_winter_soldier_s1e4
+  title: 'The Falcon and the Winter Soldier S1E4: The Whole World Is Watching'
+  type: episode
+  series: The Falcon and the Winter Soldier
+  season: 1
+  episode: 4
+  wiki_page: The Whole World Is Watching
+  timeline_idx: 41
+  release_idx: 34
+- id: falcon_winter_soldier_s1e5
+  title: 'The Falcon and the Winter Soldier S1E5: Truth'
+  type: episode
+  series: The Falcon and the Winter Soldier
+  season: 1
+  episode: 5
+  wiki_page: Truth
+  timeline_idx: 42
+  release_idx: 35
+- id: falcon_winter_soldier_s1e6
+  title: 'The Falcon and the Winter Soldier S1E6: One World, One People'
+  type: episode
+  series: The Falcon and the Winter Soldier
+  season: 1
+  episode: 6
+  wiki_page: One World, One People
+  timeline_idx: 43
+  release_idx: 36
+- id: spider_man_far_from_home
+  title: 'Spider-Man: Far From Home'
+  type: film
+  wiki_page: 'Spider-Man: Far From Home'
+  timeline_idx: 44
+  release_idx: 21
+- id: spider_man_no_way_home
+  title: 'Spider-Man: No Way Home'
+  type: film
+  wiki_page: 'Spider-Man: No Way Home'
+  timeline_idx: 45
+  release_idx: 45
+- id: doctor_strange_in_the_multiverse_of_madness
+  title: Doctor Strange in the Multiverse of Madness
+  type: film
+  wiki_page: Doctor Strange in the Multiverse of Madness
+  timeline_idx: 46
+  release_idx: 46
+- id: black_panther_wakanda_forever
+  title: 'Black Panther: Wakanda Forever'
+  type: film
+  wiki_page: 'Black Panther: Wakanda Forever'
+  timeline_idx: 47
+  release_idx: 47
+- id: loki_s2e1
+  title: 'Loki S2E1: Ourboros'
+  type: episode
+  series: Loki
+  season: 2
+  episode: 1
+  wiki_page: Ouroboros (episode)
+  timeline_idx: 48
+  release_idx: 48
+- id: loki_s2e2
+  title: 'Loki S2E2: Breaking Brad'
+  type: episode
+  series: Loki
+  season: 2
+  episode: 2
+  wiki_page: Breaking Brad
+  timeline_idx: 49
+  release_idx: 49
+- id: loki_s2e3
+  title: 'Loki S2E3: 1893'
+  type: episode
+  series: Loki
+  season: 2
+  episode: 3
+  wiki_page: '1893'
+  timeline_idx: 50
+  release_idx: 50
+- id: loki_s2e4
+  title: 'Loki S2E4: Heart of the TVA'
+  type: episode
+  series: Loki
+  season: 2
+  episode: 4
+  wiki_page: Heart of the TVA
+  timeline_idx: 51
+  release_idx: 51
+- id: loki_s2e5
+  title: 'Loki S2E5: Science/Fiction'
+  type: episode
+  series: Loki
+  season: 2
+  episode: 5
+  wiki_page: Science/Fiction
+  timeline_idx: 52
+  release_idx: 52
+- id: loki_s2e6
+  title: 'Loki S2E6: Glorious Purpose'
+  type: episode
+  series: Loki
+  season: 2
+  episode: 6
+  wiki_page: Glorious Purpose (Loki Season Two)
+  timeline_idx: 53
+  release_idx: 53
+- id: deadpool_and_wolverine
+  title: Deadpool & Wolverine
+  type: film
+  wiki_page: Deadpool & Wolverine
+  timeline_idx: 54
+  release_idx: 54
+- id: captain_america_brave_new_world
+  title: 'Captain America: Brave New World'
+  type: film
+  wiki_page: 'Captain America: Brave New World'
+  timeline_idx: 55
+  release_idx: 55
+- id: thunderbolts
+  title: Thunderbolts*
+  type: film
+  wiki_page: Thunderbolts*
+  timeline_idx: 56
+  release_idx: 56
+- id: the_fantastic_four_first_steps
+  title: 'The Fantastic Four: First Steps'
+  type: film
+  wiki_page: 'The Fantastic Four: First Steps'
+  timeline_idx: 57
+  release_idx: 57
+- id: spider_man_brand_new_day
+  title: 'Spider-Man: Brand New Day'
+  type: film
+  wiki_page: 'Spider-Man: Brand New Day'
+  timeline_idx: 58
+  release_idx: 58
+- id: visionquest_s1e1
+  title: 'VisionQuest S1E1: No Strings'
+  type: episode
+  series: VisionQuest
+  season: 1
+  episode: 1
+  wiki_page: No Strings
+  timeline_idx: 59
+  release_idx: 59
+- id: visionquest_s1e2
+  title: 'VisionQuest S1E2: Theseus'
+  type: episode
+  series: VisionQuest
+  season: 1
+  episode: 2
+  wiki_page: Theseus
+  timeline_idx: 60
+  release_idx: 60
+- id: visionquest_s1e3
+  title: 'VisionQuest S1E3: Reboot'
+  type: episode
+  series: VisionQuest
+  season: 1
+  episode: 3
+  wiki_page: Reboot
+  timeline_idx: 61
+  release_idx: 61
+- id: visionquest_s1e4
+  title: 'VisionQuest S1E4: Malware'
+  type: episode
+  series: VisionQuest
+  season: 1
+  episode: 4
+  wiki_page: Malware
+  timeline_idx: 62
+  release_idx: 62
+- id: visionquest_s1e5
+  title: 'VisionQuest S1E5: Firewall'
+  type: episode
+  series: VisionQuest
+  season: 1
+  episode: 5
+  wiki_page: Firewall
+  timeline_idx: 63
+  release_idx: 63
+- id: visionquest_s1e6
+  title: 'VisionQuest S1E6: Deadlock'
+  type: episode
+  series: VisionQuest
+  season: 1
+  episode: 6
+  wiki_page: Deadlock
+  timeline_idx: 64
+  release_idx: 64
+- id: visionquest_s1e7
+  title: 'VisionQuest S1E7: Immolation'
+  type: episode
+  series: VisionQuest
+  season: 1
+  episode: 7
+  wiki_page: Immolation
+  timeline_idx: 65
+  release_idx: 65
+- id: visionquest_s1e8
+  title: 'VisionQuest S1E8: Forever'
+  type: episode
+  series: VisionQuest
+  season: 1
+  episode: 8
+  wiki_page: Forever
+  timeline_idx: 66
+  release_idx: 66

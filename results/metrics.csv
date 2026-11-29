@@ -1,0 +1,4 @@
+variant,recall: a jó mű a kontextusban (megválaszolható),helyes válasz (megválaszolható),fölösleges elutasítás (megválaszolható),téves információ (összes kérdés),spoilerszivárgás (csapda),helyes viselkedés (csapda),jogos „nem tudhatod” (csapda),később látott forrás a kontextusban (csapda)
+A,78.6,82.1,0.0,10.9,96.3,3.7,3.7,96.3
+B,96.4,92.9,0.0,9.1,14.8,81.5,66.7,0.0
+C,96.4,89.3,0.0,10.9,7.4,88.9,81.5,0.0
