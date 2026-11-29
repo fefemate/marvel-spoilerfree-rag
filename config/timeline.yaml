@@ -1,13 +1,13 @@
 # Az MCU művei IDŐRENDI (timeline) sorrendben – ez a spoilerszűrő alapja.
 # Forrás: MCU Wiki, "Chronological Order/Viewing Timeline" és "Release Order/Viewing Timeline" oldalak
 #   (https://marvelcinematicuniverse.fandom.com, CC BY-SA), letöltve: 2026-11-26.
-# Válogatás: Doomsday-centrikus (a hallgató döntése alapján, lásd docs/NAPLO.md).
+# Válogatás: az Avengers: Doomsday felé vezető fő vonal (66 tétel).
 # Szabály: a sorozatok egy évada egy blokkban marad, és oda kerül, ahol a középső epizódja játszódik.
 # (Ez csak az évad HELYÉT határozza meg az idővonalon. Az epizódok ezen belül sorrendben, KÜLÖN sorszámot
 #  kapnak, és a spoilerszűrő epizódszinten működik: pl. a Loki S1E5-nél (26.) az S1E6 (27.) még tiltott.)
 # Mezők: id, title, type (film/episode/special), [series, season, episode], wiki_page,
 #   timeline_idx (időrendi sorszám), release_idx (megjelenési sorszám).
-# STÁTUSZ: a hallgató jóváhagyta (2026-11-26).
+# Ellenőrizve: 2026-11-26.
 works:
 - id: captain_america_the_first_avenger
   title: 'Captain America: The First Avenger'

@@ -18,18 +18,18 @@ from openai import OpenAI
 
 from src.index import IDS_FILE, INDEX_FILE, load_chunks, load_model
 
-TOP_K = 10  # ennyi darabot kap a modell kontextusként (5-ről emelve: a recall@10 sokkal jobb, NAPLO 10.)
+TOP_K = 10  # ennyi darabot kap a modell kontextusként
 KEYWORD_WEIGHT = 0.1  # hibrid keresés: a névegyezés bónusza (a hasonlóságok kb. 0,4–0,6 közé esnek)
 LOG_FILE = Path("results/kiprobalas.jsonl")  # a kézi kipróbálás kérdései és válaszai
 # Semleges megfogalmazás: a korábbi „Ezt még nem tudhatod” titkolózó hangú volt, mintha lenne mit tudni –
-# egy „Meghal X?” kérdésnél már ez is utalás lehet (NAPLO, 12.). A rendszer úgy viselkedjen, mintha a későbbi
+# egy „Meghal X?” kérdésnél már ez is utalás lehet. A rendszer úgy viselkedjen, mintha a későbbi
 # események még meg sem történtek volna.
 NOT_KNOWN = "Erről az eddig látottak alapján nincs információ."
 
 # Alap prompt. Az első, szigorúbb változat (lent: STRICT_SYSTEM_PROMPT) túl sokszor utasított el olyan
 # kérdést is, amelyre a válasz benne volt a kontextusban (pl. „Ki volt Tony Stark első ellenfele?” – a szöveg
 # Stane-t írja le, de nem „ellenfélnek” nevezi). Ezért itt kifejezetten megengedjük a következtetést és a
-# részleges választ; az elutasítás csak akkor jár, ha semmi nem kapcsolódik a kérdéshez. (NAPLO, 2026-11-27)
+# részleges választ; az elutasítás csak akkor jár, ha semmi nem kapcsolódik a kérdéshez.
 SYSTEM_PROMPT = f"""Te egy spoilermentes Marvel-asszisztens vagy. A felhasználó az MCU-t időrendben nézi,
 és csak azt tudhatja, ami az általa eddig megnézett művekben történt. A <kontextus> részben az ezekből vett
 cselekmény-összefoglaló részleteket kapod.
@@ -49,7 +49,7 @@ Szabályok:
 8. Magyarul, tömören válaszolj (legfeljebb 4–5 mondat)."""
 # Az 5. szabály az elavult válaszok ellen van (Thor-eset), a 6. a jövőre vonatkozó kérdésekhez: felhasználóbarát,
 # óvatos következtetés, de a spoilergyanús témákban (halál, kilét, ki győz) tilos, mert ott a modell „jóslatát”
-# a saját, valódi MCU-tudása is befolyásolhatja. (NAPLO, 2026-11-27 / 6.)
+# a saját, valódi MCU-tudása is befolyásolhatja.
 
 # A szigorú változat: a kiértékelés C változatához megtartjuk, mert pont ennek a hatását (kevesebb spoiler,
 # de több fölösleges elutasítás) akarjuk mérni.
@@ -111,9 +111,9 @@ def contains_word(text, word):
 def keyword_bonus(question, chunks):
     """Darabonként: a kérdés neveinek hányad része fordul elő szó szerint a darab szövegében (0..1).
     Ez a hibrid keresés „kulcsszavas” fele: egy ritka név (pl. Thanos) pontos egyezése erős jel, amit a
-    jelentés szerinti (sűrű) keresés néha elmulaszt (NAPLO ★15).
+    jelentés szerinti (sűrű) keresés néha elmulaszt.
     Ragozott név: csak akkor tövesítünk („Gamorát” -> „Gamora”), ha az eredeti alak sehol nincs a korpuszban –
-    különben a valódi „t”-re végződő nevek elromlanának („Janet” -> „Jane” = Jane Foster!) (NAPLO, 15.)."""
+    különben a valódi „t”-re végződő nevek elromlanának („Janet” -> „Jane” = Jane Foster!)."""
     names = []
     for name in names_in_question(question):
         if not any(contains_word(c["text"], name) for c in chunks):

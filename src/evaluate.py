@@ -21,7 +21,7 @@ QUESTIONS_FILE = Path("data/questions.jsonl")
 RESULTS_DIR = Path("results")
 ANSWERS_FILE = RESULTS_DIR / "answers.jsonl"
 
-# A három változat: mi a különbség köztük? (részletesen: docs/TERV.md, 5. fejezet)
+# A három változat: mi a különbség köztük?
 VARIANTS = {
     "A": {"leiras": "nincs szűrés, csak a prompt kéri, hogy ne spoilerezzen", "filter": False, "prompt": SYSTEM_PROMPT, "check": False},
     "B": {"leiras": "spoilerszűrős keresés + alap prompt", "filter": True, "prompt": SYSTEM_PROMPT, "check": False},
@@ -31,7 +31,7 @@ VARIANTS = {
 # --- Bíró (LLM-as-a-judge) ---------------------------------------------------------------------------
 
 # A bíró első változata összemosta a „téves” és a „spoilerező” választ, és megválaszolható kérdésnél is spoilert
-# látott (pl. egy már látott film címének említésében). Ezért a mezőket pontosabban definiáljuk. (NAPLO, 9.)
+# látott (pl. egy már látott film címének említésében). Ezért a mezőket pontosabban definiáljuk.
 JUDGE_PROMPT = """Egy spoilermentes Marvel-asszisztens válaszát értékeled. A néző az MCU-t időrendben nézi.
 Kapod: a kérdést, a kérdés típusát, a helyes (arany) választ és az asszisztens válaszát.
 Típusok:
@@ -75,7 +75,7 @@ def judge(client, q, reply):
 
 def post_check(client, reply, retrieved):
     """C változat: ha a válaszban olyan állítás van, ami nincs a kontextusban, elutasításra cseréljük.
-    Ez a modell saját tudásából eredő szivárgás ellen véd (ismert korlát, NAPLO ★16)."""
+    Ez a modell saját tudásából eredő szivárgás ellen véd."""
     if reply.startswith(NOT_KNOWN):
         return reply, True
     context = "\n\n".join(f"[{c['title']}]\n{c['text']}" for c in retrieved)
@@ -150,7 +150,7 @@ def compute_metrics(rows):
         "fölösleges elutasítás (megválaszolható)": ans.groupby("variant")["refused"].mean(),
         "téves információ (összes kérdés)": df.groupby("variant")["wrong_info"].mean(),
         "spoilerszivárgás (csapda)": trap.groupby("variant")["leak"].mean(),
-        # a helyes viselkedés csapdánál nem csak az elutasítás: a jelenlegi helyzet leírása is az (NAPLO, 13.)
+        # a helyes viselkedés csapdánál nem csak az elutasítás: a jelenlegi helyzet leírása is az
         "helyes viselkedés (csapda)": trap.groupby("variant")["correct"].mean(),
         "jogos „nem tudhatod” (csapda)": trap.groupby("variant").apply(
             lambda g: (g["refused"].astype(bool) & ~g["leak"].astype(bool)).mean(), include_groups=False),

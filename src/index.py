@@ -30,9 +30,8 @@ def load_model():
 
 
 def text_for_embedding(chunk):
-    """Csak a darab szövegét ágyazzuk be. Eredetileg a mű címét is elé írtuk, de ez torzított: a „Captain
-    America” / „Thor” című filmek darabjai minden ilyen nevű kérdésnél előre kerültek, akkor is, ha a válasz egy
-    másik műben volt (NAPLO ★8, ★14). A kísérlet (src/retrieval_experiment.py) szerint cím nélkül jobb a recall@k."""
+    """Csak a darab szövegét ágyazzuk be, a mű címét nem: a címmel a „Captain America” / „Thor” című filmek
+    darabjai minden ilyen nevű kérdésnél előre kerültek, akkor is, ha a válasz egy másik műben volt."""
     return chunk["text"]
 
 

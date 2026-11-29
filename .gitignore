@@ -6,4 +6,3 @@ __pycache__/
 data/index/*.npy
 gknm_mitm004-main/
 results/kiprobalas.jsonl
-CLAUDE.md
